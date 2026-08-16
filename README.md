@@ -1,12 +1,12 @@
 # Autonomous Mobile Robotics — Mapping, Localization & Navigation
 
-A ROS-based autonomous navigation system for a **Jackal UGV** in a Gazebo simulation environment, developed as part of the NUS ME5413 Autonomous Mobile Robotics course (AY25/26).
+A ROS-based autonomous navigation system for a **Jackal UGV** in a Gazebo simulation environment.
 
 The robot autonomously maps an unknown environment, localises itself within it, and navigates through a multi-level world to reach a series of goals while avoiding dynamic obstacles.
 
 ![Overview](media/overview.png)
 
-> **Note:** The complete group project also includes a perception module (YOLOv5-based object detection and EasyOCR digit recognition) developed by teammates. This repository covers only the **mapping, localization, and navigation** components.
+> **Note:** The complete project also includes a perception module (YOLOv5-based object detection and EasyOCR digit recognition). This repository covers only the **mapping, localization, and navigation** components.
 
 ---
 
@@ -40,7 +40,7 @@ Navigation  ──►  move_base  ──►  global + local path planning  ─�
 | Mapping | slam_toolbox (Ceres-based online SLAM) |
 | Localization | AMCL (Adaptive Monte Carlo Localization) |
 | Navigation | move_base (DWA local planner) |
-| Visualization | RViz with custom interactive panel |
+| Visualization | RViz |
 
 ---
 
@@ -57,14 +57,6 @@ SLAM is performed using `slam_toolbox` in online asynchronous mode. The robot is
 Once the map is built, `AMCL` provides real-time pose estimation via particle filtering. `move_base` plans and executes paths using a global planner (Navfn) and a local planner (DWA), while publishing velocity commands to the robot.
 
 ![RViz Navigation](media/rviz_navigation.png)
-
----
-
-## Interactive Panel
-
-A custom RViz plugin provides an interactive control panel for setting navigation goals and monitoring the robot's state during the mission.
-
-![Control Panel](media/control_panel.png)
 
 ---
 
@@ -122,10 +114,10 @@ rosrun map_server map_saver -f ~/map
 ```bash
 roslaunch world navigation.launch
 ```
-Set a goal in RViz using the **2D Nav Goal** tool or the custom interactive panel.
+Set a goal in RViz using the **2D Nav Goal** tool.
 
 ---
 
 ## Acknowledgements
 
-Built upon the [ME5413 starter framework](https://github.com/BenedictChannn/ME5413_Final_Project-Team10) provided by the course. SLAM and navigation stacks are based on [slam_toolbox](https://github.com/SteveMacenski/slam_toolbox) and the ROS Navigation Stack.
+Built upon the [ME5413 starter framework](https://github.com/BenedictChannn/ME5413_Final_Project-Team10). SLAM and navigation stacks are based on [slam_toolbox](https://github.com/SteveMacenski/slam_toolbox) and the ROS Navigation Stack.
