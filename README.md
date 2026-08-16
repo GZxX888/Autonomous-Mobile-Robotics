@@ -120,4 +120,4 @@ Set a goal in RViz using the **2D Nav Goal** tool.
 
 ## Acknowledgements
 
-Built upon the [ME5413 starter framework](https://github.com/BenedictChannn/ME5413_Final_Project-Team10). SLAM and navigation stacks are based on [slam_toolbox](https://github.com/SteveMacenski/slam_toolbox) and the ROS Navigation Stack.
+Built upon a [team starter framework](https://github.com/BenedictChannn/ME5413_Final_Project-Team10). SLAM and navigation stacks are based on [slam_toolbox](https://github.com/SteveMacenski/slam_toolbox) and the ROS Navigation Stack.
